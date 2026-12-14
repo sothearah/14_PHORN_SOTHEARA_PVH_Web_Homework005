@@ -1,7 +1,7 @@
 "use client";
 
 import React from "react";
-import SeacrchBarComponent from "../components/NavbarComponent";
+import SeacrchBarComponent from "./button/SearchBarComponent";
 import Image from "next/image";
 
 const NavbarComponent = () => {
